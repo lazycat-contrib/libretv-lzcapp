@@ -9,7 +9,7 @@ application:
 services:
   libretv:
     # upstream: ghcr.io/bestzwei/libretv-next:2.24.2
-    image: registry.lazycat.cloud/czyt/bestzwei/libretv:4bcfe2637db74d1e
+    image: ghcr.1ms.run/bestzwei/libretv-next:2.24.2
     environment:
       TZ: Asia/Shanghai
 {{if .U.enable_auth}}

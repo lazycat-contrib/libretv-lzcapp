@@ -1,5 +1,5 @@
 package: cloud.lazycat.app.libretv
-version: 2.0.1
+version: 2.24.2
 name: LibreTV
 description: 免费在线视频搜索与观看平台
 min_os_version: "1.5.0"
