@@ -21,7 +21,7 @@ images:
   - id: libretv
     target: service
     service: libretv
-    source: ghcr.io/bestzwei/libretv
+    source: ghcr.io/bestzwei/libretv-next
     channel: stable
     sort: semver
     tag_regex: '^v?\d+\.\d+\.\d+$'
