@@ -26,12 +26,12 @@ images:
     sort: semver
     tag_regex: '^v?\d+\.\d+\.\d+$'
     delivery:
-      mode: lazycat
+      mode: mirror
 
 stores:
   official:
-    enabled: true
-    skip_if_version_exists: true
+    enabled: false
+    skip_if_version_exists: false
     changelog_locales: [zh, en]
   private:
     enabled: true
