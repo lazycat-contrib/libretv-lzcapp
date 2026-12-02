@@ -8,7 +8,7 @@ application:
       backend: http://libretv:8080/
 services:
   libretv:
-    # upstream: ghcr.io/bestzwei/libretv:2.0.1
+    # upstream: ghcr.io/bestzwei/libretv-next:2.24.2
     image: registry.lazycat.cloud/czyt/bestzwei/libretv:4bcfe2637db74d1e
     environment:
       TZ: Asia/Shanghai
