@@ -8,8 +8,8 @@ application:
       backend: http://libretv:8080/
 services:
   libretv:
-    # upstream: ghcr.io/bestzwei/libretv-next:2.24.2
-    image: ghcr.1ms.run/bestzwei/libretv-next:2.24.2
+    # upstream: ghcr.io/bestzwei/libretv-next:2.24.3
+    image: ghcr.1ms.run/bestzwei/libretv-next:2.24.3
     environment:
       TZ: Asia/Shanghai
 {{if .U.enable_auth}}
